@@ -1,0 +1,19 @@
+<LinearLayout
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/profile"/>
+
+    <TextView
+        android:text="MUHAMMAD ARRASY"/>
+
+    <TextView
+        android:text="221501001"/>
+
+    <Button
+        android:text="Edit Profil"/>
+
+</LinearLayout>

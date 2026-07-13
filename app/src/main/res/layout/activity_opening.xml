@@ -1,0 +1,25 @@
+<LinearLayout
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:src="@drawable/opening"/>
+
+    <TextView
+        android:text="Selamat Datang Di Ruang Belajar"
+        android:textStyle="bold"
+        android:textSize="22sp"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="Masuk"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:text="Daftar"/>
+
+</LinearLayout>

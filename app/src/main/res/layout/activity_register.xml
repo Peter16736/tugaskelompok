@@ -1,0 +1,17 @@
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:hint="Nama"/>
+
+    <EditText
+        android:hint="Email"/>
+
+    <EditText
+        android:hint="Password"/>
+
+    <Button
+        android:text="Daftar"/>
+
+</LinearLayout>
